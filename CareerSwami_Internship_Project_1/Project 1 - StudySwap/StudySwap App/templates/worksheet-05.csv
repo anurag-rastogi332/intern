@@ -1,0 +1,3 @@
+Bug ID,Cause,Fix,Regression test,Remaining risk
+BUG-01,Non-atomic seat count check,Conditional atomic update,T06,Transactions recommended for production
+BUG-02,Stale UI after mutation,Reload session list,Book/cancel journey,None known for demo

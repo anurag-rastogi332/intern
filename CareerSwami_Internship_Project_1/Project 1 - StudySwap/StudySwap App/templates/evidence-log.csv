@@ -1,0 +1,8 @@
+Evidence ID,Checkpoint,Artifact,Link or path,Date,Notes
+E01,01,README and entity diagram,docs/user-stories.md;docs/entity-diagram.md,,Add screenshot/link before submission
+E02,01,Health endpoint screenshot,, ,Capture /api/health with database connected
+E03,02,API contract,docs/api-contract.md,,Attach request/response examples
+E04,03,Working app demo,, ,Record 3-minute demo
+E05,04,10-test report,docs/test-plan.md,,Replace Pending with actual results
+E06,05,Release notes,docs/release-notes.md,,Capture before/after evidence
+E07,06,Final portfolio link,, ,Ensure anyone with link can view

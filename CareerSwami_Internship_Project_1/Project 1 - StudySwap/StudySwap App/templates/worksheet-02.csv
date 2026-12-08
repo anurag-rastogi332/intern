@@ -1,0 +1,4 @@
+Route and method,Request,Success response,Validation,Error response
+GET /api/sessions,Optional search and subject,200 sessions array,Query safely escaped,500
+POST /api/sessions/:id/bookings,studentName and email,201 booking,Name and email valid,400/404/409
+DELETE /api/bookings/:bookingId,Booking ID,200 cancelled,ID valid and booking confirmed,400/404/409

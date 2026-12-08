@@ -1,0 +1,4 @@
+Test ID,Setup,Action,Expected,Actual and evidence
+T01,API and DB active,GET health,200 database connected,Pending
+T06,Session capacity reached,Try booking,409 no capacity change,Pending
+T08,Confirmed booking,Cancel,Seat count released,Pending

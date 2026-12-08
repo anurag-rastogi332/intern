@@ -1,0 +1,3 @@
+User story,Entity or field,Rule,Smallest proof,Open question
+As a student I can browse sessions,Session,Only seeded upcoming sessions shown,GET /api/sessions,Timezone handling
+As a student I can book a seat,Booking,Capacity must remain available,POST booking returns 201,Should login be required?

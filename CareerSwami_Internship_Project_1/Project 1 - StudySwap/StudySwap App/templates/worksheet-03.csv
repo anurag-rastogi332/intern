@@ -1,0 +1,4 @@
+Journey step,UI state,API call,Stored change,Expected result
+Browse,Loading then cards,GET /api/sessions,None,Session list appears
+Book,Modal and submit,POST /api/sessions/:id/bookings,Booking created and bookedCount +1,Confirmed seat
+Cancel,My bookings list,DELETE /api/bookings/:id,Booking cancelled and bookedCount -1,Seat released

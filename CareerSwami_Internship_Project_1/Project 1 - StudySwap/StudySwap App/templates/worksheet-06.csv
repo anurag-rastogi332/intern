@@ -1,0 +1,5 @@
+Setup step,Command or file,Expected output,Troubleshooting
+Install dependencies,npm run install:all,Packages installed,Use Node.js 20+
+Configure env,Copy server/.env.example to server/.env,Connection URI set,Check MongoDB is reachable
+Seed,npm run seed,Seeded 6 sessions,Confirm database URI
+Run,npm run dev,Frontend and API running,Ports 5173 and 5000 must be free
